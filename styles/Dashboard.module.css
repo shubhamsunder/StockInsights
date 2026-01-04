@@ -1,0 +1,227 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 2rem;
+}
+
+.header h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    background: linear-gradient(to right, white, #9ca3af);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.header p {
+    color: var(--text-muted);
+    margin-top: 0.25rem;
+}
+
+.statsGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+}
+
+.statCard {
+    display: flex;
+    flex-direction: column;
+}
+
+.statLabel {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    margin-bottom: 0.5rem;
+}
+
+.statValue {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--text-main);
+}
+
+.statSub {
+    font-size: 0.9rem;
+    margin-top: 0.25rem;
+    font-weight: 500;
+}
+
+.success {
+    color: var(--success);
+}
+
+.danger {
+    color: var(--danger);
+}
+
+.neutral {
+    color: var(--text-muted);
+}
+
+.sectionTitle {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+    color: var(--text-main);
+}
+
+.tableCard {
+    padding: 0;
+    overflow: hidden;
+}
+
+.tableWrapper {
+    overflow-x: auto;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.table th {
+    padding: 1rem 1.5rem;
+    font-weight: 500;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    border-bottom: 1px solid var(--border);
+    white-space: nowrap;
+}
+
+.table td {
+    padding: 1.25rem 1.5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+    vertical-align: middle;
+    color: var(--text-main);
+    font-size: 0.95rem;
+}
+
+.table tr:last-child td {
+    border-bottom: none;
+}
+
+.table tr:hover {
+    background: rgba(255, 255, 255, 0.02);
+}
+
+.stockSymbol {
+    font-weight: 600;
+}
+
+.stockName {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+.textSuccess {
+    color: var(--success);
+}
+
+.textDanger {
+    color: var(--danger);
+}
+
+.badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    padding: 0.25rem 0.75rem;
+    border-radius: 99px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.buyBadge {
+    background: rgba(16, 185, 129, 0.15);
+    color: var(--success);
+}
+
+.sellBadge {
+    background: rgba(239, 68, 68, 0.15);
+    color: var(--danger);
+}
+
+.holdBadge {
+    background: rgba(59, 130, 246, 0.15);
+    color: #60a5fa;
+}
+
+.confidenceWrapper {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.confidenceBar {
+    width: 80px;
+    height: 6px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 99px;
+    overflow: hidden;
+}
+
+.confidenceFill {
+    height: 100%;
+    background: var(--primary);
+    border-radius: 99px;
+}
+
+.confidenceText {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    min-width: 32px;
+}
+
+.errorBanner {
+    background: rgba(239, 68, 68, 0.1);
+    border: 1px solid rgba(239, 68, 68, 0.2);
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.errorContent {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.errorIcon {
+    color: #ef4444;
+    flex-shrink: 0;
+    margin-top: 0.2rem;
+}
+
+.errorTitle {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #ef4444;
+    margin: 0 0 0.25rem 0;
+}
+
+.errorText {
+    color: var(--text-muted);
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+.reconnectButton {
+    flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+    .errorBanner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .reconnectButton {
+        width: 100%;
+    }
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1767485413596,
+    "email": "shubham.sunder@gmail.com",
+    "password": "$2b$10$l2op.3gCjWBxr6dRayxh3.21u4OeW7cksfNcR8rBhUrEIOtQQk8Ga",
+    "name": "Shubham",
+    "createdAt": "2026-01-04T00:10:13.596Z"
+  },
+  {
+    "id": 1767487526642,
+    "email": "verify@test.com",
+    "password": "$2b$10$KtWtMji6mxcU0vuPNpRL.uOcdgHNrf0YcP5ZRwIxgMX/zUsJP64uC",
+    "name": "Verifier",
+    "createdAt": "2026-01-04T00:45:26.642Z"
+  }
+]

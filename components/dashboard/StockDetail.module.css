@@ -1,0 +1,191 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 2rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid #333;
+}
+
+.symbol {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 0.25rem;
+}
+
+.sector {
+    color: #888;
+    font-size: 0.9rem;
+}
+
+.priceInfo {
+    text-align: right;
+}
+
+.price {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 0.25rem;
+}
+
+.change {
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.section {
+    margin-bottom: 2rem;
+}
+
+.sectionTitle {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #aaa;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.recommendationBox {
+    background-color: #252525;
+    padding: 1.5rem;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    border: 1px solid #333;
+}
+
+.actionBadge {
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+}
+
+.buyBadge {
+    background-color: rgba(16, 185, 129, 0.2);
+    color: #34d399;
+}
+
+.sellBadge {
+    background-color: rgba(239, 68, 68, 0.2);
+    color: #f87171;
+}
+
+.holdBadge {
+    background-color: rgba(245, 158, 11, 0.2);
+    color: #fbbf24;
+}
+
+.confidenceWrapper {
+    flex: 1;
+}
+
+.confidenceLabel {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+    color: #ccc;
+}
+
+.progressBar {
+    height: 8px;
+    background-color: #444;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.progressFill {
+    height: 100%;
+    transition: width 0.5s ease-out;
+}
+
+.reasonsList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.reasonItem {
+    padding: 0.75rem;
+    border-bottom: 1px solid #333;
+    color: #ddd;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.reasonItem:last-child {
+    border-bottom: none;
+}
+
+.reasonBullet {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: #6366f1;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+}
+
+.indicatorCard {
+    background-color: #252525;
+    padding: 1rem;
+    border-radius: 8px;
+    border: 1px solid #333;
+}
+
+.indicatorLabel {
+    color: #888;
+    font-size: 0.85rem;
+    margin-bottom: 0.5rem;
+}
+
+.indicatorValue {
+    color: #fff;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.textSuccess {
+    color: #34d399;
+}
+
+.textDanger {
+    color: #f87171;
+}
+
+.newsList {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.newsItem {
+    padding: 1rem;
+    background-color: #252525;
+    border-radius: 8px;
+    border-left: 3px solid #6366f1;
+}
+
+.newsHeadline {
+    display: block;
+    color: #eee;
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+}
+
+.newsTime {
+    font-size: 0.8rem;
+    color: #888;
+}

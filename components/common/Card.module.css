@@ -1,0 +1,14 @@
+.card {
+    padding: 1.5rem;
+    position: relative;
+    background: var(--bg-card);
+    /* Fallback */
+    background: var(--glass-bg);
+}
+
+.title {
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--text-main);
+}
